@@ -3,5 +3,7 @@ The training involves calls to LBFGS optimizer. It makes use of some memory to s
 In LBFGS.h, line 49:
 Change the value 5 to a higher value, say 100.
 
+Make sure ``log_mode=1'' to avoid errors.
+
 Recompile the binary and you are set.
 
